@@ -6,7 +6,7 @@ Your Name: Alexandra Duckworth
 
 Server: /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3
 
-Repository URL: https://github.com/aduckwo4-boop/EPP622-2026-SNPCalling/wiki
+Repository URL: https://github.com/aduckwo4-boop/EPP622-2026-Test3/wiki
 
 ## Setup
 Create directory and copy the files with raw reads and the full Appalachian Spring assembly.
