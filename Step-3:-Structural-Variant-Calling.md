@@ -70,7 +70,7 @@ Submitted the job.
 sbatch cutesv.qsh 
 ```
 
-##Output Files
+## Output Files
 ```bash
 02_cutesv/
 ├── CherBrave3.vcf
