@@ -27,10 +27,10 @@ conda activate svs
 # Set file paths
 BAM=/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.sorted.bam
 
-REF=/lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta
+REF=/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/test3_option1/genome_assembly/AppSpring_1.0.0_Hap1.Chr.fasta
 
 # Move to cuteSV directory
-cd /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/02_cuteSV
+cd /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/02_cutesv
 
 # Create working directory
 mkdir -p CherBrave3_workdir
@@ -48,23 +48,21 @@ cuteSV \
   --genotype \
   --threads 8
 ```
-
 ```bash
-SURVIVOR stats AppSpring2.vcf -1 -1 -1 AppSpring2.vcf.stats.txt
+sbatch cutesv.qsh 
+```
+```bash
+conda activate svs
 SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 ```
 
 ```bash
-grep -c '0/0' *vcf 
-grep -c '0/1' *vcf
-grep -c '1/1' *vcf
-```
-
-
-```bash
-grep '1/1' CherBrave3.vcf | head -n 1000 | tail -n 10
+grep -c '0/0' CherBrave3.vcf
+grep -c '0/1' CherBrave3.vcf
+grep -c '1/1' CherBrave3.vcf
+grep -c 'IMPRECISE' CherBrave3.vcf
 ```
 
 ```bash
-
+awk '$1 == "AppSpring_1.0.0_Hap1_Chr09" && $0 !~ /^#/ {print}' CherBrave3.vcf | wc -l
 ```
