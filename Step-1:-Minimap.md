@@ -4,6 +4,7 @@
 mkdir 01_minimap2
 cd 01_minimap2
 nano minimap2.qsh
+#nano: opens text editor to create the SLURM script
 ```
 
 
@@ -42,6 +43,31 @@ do
   samtools coverage "$SAMPLE.bam" > "$SAMPLE.coverage.txt"
 
 done
+
+#SBATCH: specifies resources and settings for the job
+#cpus-per-task: requests CPU cores
+#time: sets maximum runtime
+#mem: requests 60 GB of memory
+#mail-type:sends notification when job begins, ends, or fails
+#eval: initializes conda
+#conda activate: activates the structural variants environment
+#FASTQ: specifies the previously trimmed CherBrave3 reads.
+#REF: specifies the reference genome
+#SAMPLE: sets the name used for output files
+#minimap2: aligns the trimmed reads to the reference genome
+# -a: outputs alignments in SAM format
+# -x map-hifi: uses settings for PacBio HiFi reads
+# -t 7: uses 7 threads for alignment
+# |: pipes the alignment output to samtools
+# samtools sort: sorts the alignments
+# -@ 7: uses 7 additional threads for sorting
+# -m 6G: sets the approximate memory limit per sorting thread
+# -O BAM: specifies BAM output format
+# -o: names the output BAM file
+#samtools index: creates an index for the sorted BAM file
+#samtools stats: generates alignment statistics from the BAM file
+# >: saves the statistics to a text file
+#samtools coverage: calculates coverage statistics for the reference sequences
 ```
 
 
@@ -84,5 +110,7 @@ samtools coverage "$SAMPLE.bam" > "$SAMPLE.coverage.txt"
 
 ```bash
 sbatch minimap2.qsh
+#sbatch: submits the SLURM script
+#minimap2.qsh: runs the whole genome alignment and generates BAM statistics
 ```
 
