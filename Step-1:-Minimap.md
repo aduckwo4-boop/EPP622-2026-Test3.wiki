@@ -1,13 +1,15 @@
-## Minimap
+## 1: Minimap
+Map the previously trimmed Cher Brave reads to the whole Appalachian Spring reference genome using minimap2.
 
 ```bash
 mkdir 01_minimap2
 cd 01_minimap2
 nano minimap2.qsh
+
 #nano: opens text editor to create the SLURM script
 ```
 
-
+Created the SLURM script based off of the lab script but edited to map against the whole genome. 
 ```bash
 #!/bin/bash
 #SBATCH --job-name=minimap2
@@ -44,35 +46,35 @@ do
 
 done
 
-#SBATCH: specifies resources and settings for the job
-#cpus-per-task: requests CPU cores
-#time: sets maximum runtime
-#mem: requests 60 GB of memory
-#mail-type:sends notification when job begins, ends, or fails
-#eval: initializes conda
-#conda activate: activates the structural variants environment
-#FASTQ: specifies the previously trimmed CherBrave3 reads.
-#REF: specifies the reference genome
-#SAMPLE: sets the name used for output files
-#minimap2: aligns the trimmed reads to the reference genome
-# -a: outputs alignments in SAM format
-# -x map-hifi: uses settings for PacBio HiFi reads
-# -t 7: uses 7 threads for alignment
-# |: pipes the alignment output to samtools
-# samtools sort: sorts the alignments
-# -@ 7: uses 7 additional threads for sorting
-# -m 6G: sets the approximate memory limit per sorting thread
-# -O BAM: specifies BAM output format
-# -o: names the output BAM file
-#samtools index: creates an index for the sorted BAM file
-#samtools stats: generates alignment statistics from the BAM file
-# >: saves the statistics to a text file
-#samtools coverage: calculates coverage statistics for the reference sequences
+#conda activate svs: activates the environment containing the required software
+#FASTQ: specifies the previously trimmed Cher Brave reads
+#REF: specifies the complete reference genome instead of chromosome 9 alone
+#-a: produces SAM alignments
+#-x map-hifi: uses minimap2 settings for PacBio HiFi reads
+#-t 7: uses seven threads for mapping
+#samtools sort: sorts alignments and creates the BAM file
+#samtools index: creates the BAM index
+#samtools stats: generates mapping statistics
+#samtools coverage: generates reference coverage statistics
 ```
 
+Submitted the job. 
 ```bash
 sbatch minimap2.qsh
 #sbatch: submits the SLURM script
 #minimap2.qsh: runs the whole genome alignment and generates BAM statistics
 ```
+The job completed and generated the sorted BAM, BAM index, mapping statistics, and coverage file.
+
+```bash
+#OUTPUT
+01_minimap2/
+├── CherBrave3.bam
+├── CherBrave3.bam.bai
+├── CherBrave3.stats.txt
+├── CherBrave3.coverage.txt
+├── minimap2.qsh
+└── slurm-6578754.out
+```
+Full path to BAM: /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.bam
 
