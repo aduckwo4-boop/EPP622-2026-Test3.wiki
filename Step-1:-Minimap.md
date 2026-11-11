@@ -76,5 +76,8 @@ The job completed and generated the sorted BAM, BAM index, mapping statistics, a
 ├── minimap2.qsh
 └── slurm-6578754.out
 ```
-Full path to BAM: /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.bam
+Full path to BAM: 
+```bash
+/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.bam
+```
 
