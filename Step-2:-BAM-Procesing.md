@@ -1,6 +1,16 @@
 ## BAM
+After mapping the Cher Brave reads to the whole reference genome, I used samtools to examine the mapping statistics.
 
 ```bash
+cd /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2
+grep '^SN' CherBrave3.stats.txt
+#grep '^SN': displays summary statistics
+```
+The whole-genome alignment had a mapping rate of about 99.91%, with 2,170,659 of 2,172,689 reads successfully mapped. 2,030 reads were unmapped.
+The error rate was 4.92%, calculated from the number of mismatches divided by the number of bases mapped according to the CIGAR strings. There were also 1,255,712 non-primary alignments and 734,111 supplementary alignments.
+
+```bash
+
 mdkir 02_cutesv
 cd 02_cutesv
 nano cutesv.qsh
