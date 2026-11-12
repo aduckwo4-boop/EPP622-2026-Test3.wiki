@@ -36,14 +36,14 @@ do
   SAMPLE="${SAMPLE%.bam}"
 
 # Create working directory
-mkdir -p CherBrave3_workdir
+mkdir -p ${SAMPLE}_workdir"
 
 # Run cuteSV
 cuteSV \
   "$BAM" \
   /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_1.0.0_Hap1.Chr.fasta \
   $SAMPLE.vcf \
-  $CherBrave3_workdir \
+   "${SAMPLE}_workdir" \
   --max_cluster_bias_INS 1000 \
   --diff_ratio_merging_INS 0.9 \
   --max_cluster_bias_DEL 1000 \
@@ -51,8 +51,6 @@ cuteSV \
   --genotype \
   --threads 8
 
-#BAM: specifies the BAM file generated from whole-genome mapping
-#REF: specifies the complete Appalachian Spring reference genome
 #mkdir -p: creates a working directory for temporary cuteSV files
 #cuteSV: identifies structural variants from the mapped reads
 #--max_cluster_bias_INS 1000: sets the maximum positional clustering distance for insertions
