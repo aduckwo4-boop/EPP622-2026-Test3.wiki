@@ -74,7 +74,7 @@ The job completed and generated the sorted BAM, BAM index, mapping statistics, a
 ├── CherBrave3.stats.txt
 ├── CherBrave3.coverage.txt
 ├── minimap2.qsh
-└── slurm-6578754.out
+└── slurm-6588237.out
 ```
 Full path to BAM: 
 ```bash
