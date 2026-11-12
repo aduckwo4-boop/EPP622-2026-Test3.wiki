@@ -1,7 +1,5 @@
-Use SURVIVOR to generate statistics from the structural variants. 
-
 ## Generate VCF statistics
-
+Used SURVIVOR to generate statistics from the structural variants. 
 ```bash
 cd /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/02_cutesv
 conda activate svs
