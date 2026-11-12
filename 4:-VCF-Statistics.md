@@ -19,10 +19,11 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 02_cutesv/
 ├── CherBrave3.vcf
 ├── CherBrave3.vcf.stats.txt
+├── CherBrave3.vcf.stats.txt_CHR
+├── CherBrave3.vcf.stats.txtsupport
 ├── CherBrave3_workdir
 ├── cutesv.qsh
-└── slurm-6588677.out
-
+└── slurm-6588709.out
 ```
 Full path to VCF statistics
 ```bash
