@@ -35,7 +35,7 @@ do
   minimap2 \
     -a -x map-hifi \
     -t 7 \
-    /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta\
+    /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta \
     "$FASTQ" \
     | samtools sort -@ 7 -m 6G -O BAM \
       -o "$SAMPLE.bam"
@@ -81,7 +81,7 @@ The job completed and generated the sorted BAM, BAM index, mapping statistics, a
 Full path to BAM and stats: 
 ```bash
 /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.bam
-/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBravee.stats.txt
+/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.stats.txt
 ```
 
 | Total Sequences | Reads Mapped | Reads Unmapped | 
