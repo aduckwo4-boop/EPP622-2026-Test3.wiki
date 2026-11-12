@@ -69,16 +69,3 @@ Submitted the job.
 ```bash
 sbatch cutesv.qsh 
 ```
-
-## Output Files
-```bash
-02_cutesv/
-├── CherBrave3.vcf
-├── CherBrave3_workdir/
-├── cutesv.qsh
-└── slurm-6588413.out
-```
-Full path:
-```bash
-/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/02_cutesv/CherBrave3.vcf
-```
