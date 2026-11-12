@@ -11,7 +11,18 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 #CherBrave3.vcf.stats.txt: output statistics file
 # -1 -1 -1: use default settings without additional filtering
 ```
-
+Generated stats on just chromosome 9 too.
+```bash
+awk '/^#/ || $1 == "AppSpring_1.0.0_Hap1_Chr09"' \
+  CherBrave3.vcf > CherBrave3_chr9.vcf
+SURVIVOR stats CherBrave3_chr9.vcf -1 -1 -1 CherBrave3_chr9.stats.txt
+# awk: filters the VCF file to include only chromosome 9 variants
+# $1 == "AppSpring_1.0.0_Hap1_Chr09": selects variants on chromosome 9
+# >: redirects the filtered results into a new file
+# CherBrave3_chr9.vcf: output VCF containing chromosome 9 variants
+# SURVIVOR stats: calculates summary statistics for structural variants
+# CherBrave3_chr9.stats.txt: output file containing chromosome 9 SV statistics
+```
 
 ## Output files
 ```bash
