@@ -30,6 +30,6 @@ Full path to VCF statistics
 ```
 VCF Statistics
 
-| Total | Deletions | Duplicates | Insertions | Inversions | Translocation | 
+| Total | Deletions | Duplicates | Insertions | Inversions | Translocations | 
 | --- | --- | --- | --- | --- | ---|
 | 77886 | 41156 | 174 | 33394 | 334 | 2828 |
