@@ -1,4 +1,5 @@
-| --- | Lab Results with Chromosome 9 | Whole Genome | 
+## Table Comparing Lab Results of Cherokee Brave to Chromosome 9 and the Whole Genome
+|  | Lab Results with Chromosome 9 | Whole Genome | 
 | --- | --- | --- | 
 | Total | 30095 | 77886 | 
 | DEL | 15608 | 41156 |
