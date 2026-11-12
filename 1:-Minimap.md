@@ -61,8 +61,10 @@ done
 Submitted the job. 
 ```bash
 sbatch minimap2.qsh
+grep '^SN' CherBrave3.stats.txt
 #sbatch: submits the SLURM script
 #minimap2.qsh: runs the whole genome alignment and generates BAM statistics
+#grep '^SN': look at minimap stats
 ```
 The job completed and generated the sorted BAM, BAM index, mapping statistics, and coverage file.
 
@@ -80,4 +82,8 @@ Full path to BAM:
 ```bash
 /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.bam
 ```
+
+| Total Sequences | Reads Mapped | Reads Unmapped | 
+| --- | --- | --- | 
+| 2172689 | 2170659 | 2030 | 
 
