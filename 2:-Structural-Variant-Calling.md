@@ -53,6 +53,9 @@ cuteSV \
   --genotype \
   --threads 8
 
+#BAM: Input BAM file
+#REF: Reference genome
+#CherBrave3.vcf: Output VCF file containing identified structural variants
 #mkdir -p: creates a working directory for temporary cuteSV files
 #cuteSV: identifies structural variants from the mapped reads
 #--max_cluster_bias_INS 1000: sets the maximum positional clustering distance for insertions
@@ -66,4 +69,5 @@ cuteSV \
 Submitted the job.
 ```bash
 sbatch cutesv.qsh 
+#sbatch: submits the cuteSV script to the SLURM scheduler
 ```
