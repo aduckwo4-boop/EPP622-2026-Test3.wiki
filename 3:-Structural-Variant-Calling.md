@@ -29,13 +29,11 @@ Created the SLURM script based on what we used in lab but edited.
 eval "$(conda shell.bash hook)"
 conda activate svs
 
-# Set file paths
-BAM=/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.sorted.bam
-
-REF=/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/test3_option1/genome_assembly/AppSpring_1.0.0_Hap1.Chr.fasta
-
-# Move to cuteSV directory
-cd /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/02_cutesv
+# Run cutesv on two sequence sets
+for BAM in /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/*bam
+do
+  SAMPLE="${BAM##*/}"
+  SAMPLE="${SAMPLE%.bam}"
 
 # Create working directory
 mkdir -p CherBrave3_workdir
@@ -43,9 +41,9 @@ mkdir -p CherBrave3_workdir
 # Run cuteSV
 cuteSV \
   "$BAM" \
-  "$REF" \
-  CherBrave3.vcf \
-  CherBrave3_workdir \
+  /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_1.0.0_Hap1.Chr.fasta \
+  $SAMPLE.vcf \
+  $CherBrave3_workdir \
   --max_cluster_bias_INS 1000 \
   --diff_ratio_merging_INS 0.9 \
   --max_cluster_bias_DEL 1000 \
