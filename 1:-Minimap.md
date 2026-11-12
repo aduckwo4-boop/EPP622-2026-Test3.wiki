@@ -35,7 +35,7 @@ do
   minimap2 \
     -a -x map-hifi \
     -t 7 \
-    /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_$
+    /lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta\
     "$FASTQ" \
     | samtools sort -@ 7 -m 6G -O BAM \
       -o "$SAMPLE.bam"
