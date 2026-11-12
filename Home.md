@@ -10,7 +10,7 @@ Repository URL: https://github.com/aduckwo4-boop/EPP622-2026-Test3/wiki
 
 ## Option 1: Structural Variants
 
-I repeated the Cher Brave structural variant workflow from lab using the whole genome instead of chromosome 9 alone. 
+I chose to repeat the Cher Brave structural variant workflow from lab using the whole genome instead of just chromosome 9. 
 
 ## Setup
 Create directory and copy the files with raw reads and previously trimmed reads. 
