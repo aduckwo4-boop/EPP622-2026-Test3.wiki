@@ -31,7 +31,11 @@ SURVIVOR stats CherBrave3_chr9.vcf -1 -1 -1 CherBrave3_chr9.stats.txt
 ├── CherBrave3.vcf.stats.txt
 ├── CherBrave3.vcf.stats.txt_CHR
 ├── CherBrave3.vcf.stats.txtsupport
-├── CherBrave3_workdir
+├── CherBrave3_chr9.vcf
+├── CherBrave3_chr9.stats.txt
+├── CherBrave3_chr9.stats.txt_CHR
+├── CherBrave3_chr9.stats.txtsupport
+├── CherBrave3_workdir/
 ├── cutesv.qsh
 └── slurm-6588709.out
 ```
