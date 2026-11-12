@@ -21,7 +21,7 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 ├── CherBrave3.vcf.stats.txt
 ├── CherBrave3_workdir
 ├── cutesv.qsh
-└── slurm-6588555.out
+└── slurm-6588677.out
 
 ```
 Full path to VCF statistics
