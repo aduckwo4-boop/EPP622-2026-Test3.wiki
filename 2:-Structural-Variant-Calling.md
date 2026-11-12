@@ -4,7 +4,7 @@ Use cuteSV to identify structural variants from the whole-genome BAM file.
 ## Create working directory
 ```bash
 cd /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3
-mdkir 02_cutesv
+mkdir 02_cutesv
 cd 02_cutesv
 nano cutesv.qsh
 #mkdir: creates a directory
