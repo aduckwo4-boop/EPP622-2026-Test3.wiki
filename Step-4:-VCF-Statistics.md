@@ -31,3 +31,8 @@ Full path to VCF statistics
 ```bash
 /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/02_cutesv/CherBrave3.vcf.stats.txt
 ```
+VCF Statistics
+
+| Total | Deletions | Duplicates | INS | INV | TRA | 
+| --- | --- | --- | --- | --- | ---|
+| 77886 | 41156 | 174 | 33394 | 334 | 2828 |
