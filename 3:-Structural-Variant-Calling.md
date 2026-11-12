@@ -31,12 +31,14 @@ eval "$(conda shell.bash hook)"
 conda activate svs
 
 # Set file paths
-BAM=/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.sorted.bam
+BAM=/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.bam
 
 REF=/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/test3_option1/genome_assembly/AppSpring_1.0.0_Hap1.Chr.fasta
 
 # Move to cuteSV directory
 cd /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/02_cutesv
+
+mkdir -p CherBrave3_workdir
 
 # Run cuteSV
 cuteSV \
