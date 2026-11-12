@@ -84,7 +84,7 @@ Full path to BAM and stats:
 /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.stats.txt
 ```
 
-| Total Sequences | Reads Mapped | Reads Unmapped | 
-| --- | --- | --- | 
-| 2172689 | 2170659 | 2030 | 
+| Total Sequences | Reads Mapped | Reads Unmapped | Mapping Rate | Error Rate |
+| --- | --- | --- | --- | --- |
+| 2172689 | 2170659 | 2030 | 99.91% | 4.92% |
 
