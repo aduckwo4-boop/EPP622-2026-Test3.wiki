@@ -76,7 +76,7 @@ sbatch cutesv.qsh
 ├── CherBrave3.vcf
 ├── CherBrave3_workdir/
 ├── cutesv.qsh
-└── slurm-6583924.out
+└── slurm-6588413.out
 ```
 Full path:
 ```bash
