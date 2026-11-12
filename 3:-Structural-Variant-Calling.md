@@ -13,6 +13,7 @@ nano cutesv.qsh
 
 Created the SLURM script based on what we used in lab but edited.
 ```bash
+
 #!/bin/bash
 #SBATCH --job-name=cutesv
 #SBATCH --nodes=1
@@ -29,21 +30,20 @@ Created the SLURM script based on what we used in lab but edited.
 eval "$(conda shell.bash hook)"
 conda activate svs
 
-# Run cutesv on two sequence sets
-for BAM in /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/*bam
-do
-  SAMPLE="${BAM##*/}"
-  SAMPLE="${SAMPLE%.bam}"
+# Set file paths
+BAM=/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/01_minimap2/CherBrave3.sorted.bam
 
-# Create working directory
-mkdir -p ${SAMPLE}_workdir"
+REF=/lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/test3_option1/genome_assembly/AppSpring_1.0.0_Hap1.Chr.fasta
+
+# Move to cuteSV directory
+cd /lustre/isaac24/proj/UTK0505/aduckwo4/622_test3/02_cutesv
 
 # Run cuteSV
 cuteSV \
-  "$BAM" \
-  /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_1.0.0_Hap1.Chr.fasta \
-  $SAMPLE.vcf \
-   "${SAMPLE}_workdir" \
+ "$BAM" \
+  "$REF" \
+  CherBrave3.vcf \
+  CherBrave3_workdir \
   --max_cluster_bias_INS 1000 \
   --diff_ratio_merging_INS 0.9 \
   --max_cluster_bias_DEL 1000 \
